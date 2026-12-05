@@ -1,10 +1,10 @@
 {
-    "version": "0.11.0",
+    "version": "1.0.0",
     "description": "Capture a thought in seconds, get nagged until it is sorted or done",
     "homepage": "https://github.com/paxel/oldbrainfix",
     "license": "MIT OR Apache-2.0",
-    "url": "https://github.com/paxel/oldbrainfix/releases/download/v0.11.0/oldbrainfix-0.11.0-windows-x86_64.zip",
-    "hash": "9bbbcb1a520cf3fdfd7dabc50a22dd40a64becea945b19563dbf9cc4a7d60e17",
+    "url": "https://github.com/paxel/oldbrainfix/releases/download/v1.0.0/oldbrainfix-1.0.0-windows-x86_64.zip",
+    "hash": "ca2e16ac612ffccc5d7b24a6c27299f751305f1c36703f8d13e38d1c5f388f8f",
     "bin": "oldbrainfix.exe",
     "shortcuts": [
         [
