@@ -1,10 +1,10 @@
 {
-  "version": "0.6.3",
+  "version": "0.7.0",
   "description": "WYSIWYG editor for arc42 building-block views",
   "homepage": "https://github.com/paxel/whiteboxed",
   "license": "MIT",
-  "url": "https://github.com/paxel/whiteboxed/releases/download/v0.6.3/whiteboxed-0.6.3-windows-x86_64.zip",
-  "hash": "576d0b656a1e12663db9be2ac4586e841988b57ab81b33e70532f27da90714be",
+  "url": "https://github.com/paxel/whiteboxed/releases/download/v0.7.0/whiteboxed-0.7.0-windows-x86_64.zip",
+  "hash": "88ddeafe1cce3affc06d1dcd4aab9ad2ac1ddfb28945f2b2def6d10600a4023e",
   "bin": "whiteboxed.exe",
   "shortcuts": [
     [
