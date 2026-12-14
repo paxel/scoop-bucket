@@ -1,5 +1,5 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Desktop dashboard for many git repositories",
     "homepage": "https://github.com/paxel/multigit",
     "license": "MIT",
@@ -8,9 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/paxel/multigit/releases/download/v1.1.0/multigit-1.1.0-x86_64-windows.zip",
-            "hash": "d729848c4885267854030d13ff8642b509b951e0b9f03fe7bbd4e60c8da008e9",
-            "extract_dir": "multigit-1.1.0-x86_64-windows"
+            "url": "https://github.com/paxel/multigit/releases/download/v1.2.0/multigit-1.2.0-x86_64-windows.zip",
+            "hash": "e624e8b9d45fceb289e2fda7af44bc3394c6cc6237e7e5a54a6f1887e8291d03",
+            "extract_dir": "multigit-1.2.0-x86_64-windows"
         }
     },
     "bin": [
